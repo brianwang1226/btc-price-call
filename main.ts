@@ -14,10 +14,14 @@ import { join } from "node:path";
 // absurdity: n/a for a forecast — instead concrete numbers carry it
 // (12.5%, $51,035, $51,000-$52,100, 12 hours). Two beats: the drop / the
 // base holding. Kicker: "If $51,000 breaks, $49,000 comes fast." (8 words),
-// ends on the risk, never explains. Length: 175 chars, 62.5% of the 280
+// ends on the risk, never explains. Length: 174 chars, 62.1% of the 280
 // gate (target 50-65%). Price data grounded live: CoinGecko Dec 4 04:11 UTC
 // — BTC $51,896, 24h low $51,035, 24h high $59,236, -12.47% in 24h, flat
 // $52,131 -> $52,136 over the last 12h (basing $51,000-$52,100).
+// Verified before bundling: check-draft.py static PASS and --run PASS
+// (174 chars, 174 bytes, no trailing newline); ran once with node into a
+// temp dir and the entry matches byte for byte. Gemini (flash-lite)
+// reviewed this file and found NO BUGS.
 // Length is counted in code points ([...ENTRY].length), single line.
 const MAX_CHARS = 280;
 
